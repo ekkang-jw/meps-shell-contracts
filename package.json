@@ -1,0 +1,16 @@
+{
+  "name": "@meps/shell-contracts",
+  "version": "0.1.0",
+  "description": "Shared kernel — lightweight TypeScript API contract between the MEPS shell and workspace modules.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rimraf dist"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
